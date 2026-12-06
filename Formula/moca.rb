@@ -12,25 +12,25 @@ class Moca < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/adeotek/moca/releases/download/v0.8.5/moca-v0.8.5-darwin-arm64.tar.gz"
-      sha256 "a709b5fc81564f88c62fb013be12dde8d7ead55407b7988dca4c5be3c8036f4a"
+      url "https://github.com/adeotek/moca/releases/download/v0.9.0/moca-v0.9.0-darwin-arm64.tar.gz"
+      sha256 "a2ed92bba30f7a9e329fc417cbfcfd9b23fcac2884e589a2651e0bf711340a1b"
     end
 
     on_intel do
-      url "https://github.com/adeotek/moca/releases/download/v0.8.5/moca-v0.8.5-darwin-amd64.tar.gz"
-      sha256 "5f821ee7fa7f84a64123db35455c667fe295bdad4892ba7f2c2819daf34e32ee"
+      url "https://github.com/adeotek/moca/releases/download/v0.9.0/moca-v0.9.0-darwin-amd64.tar.gz"
+      sha256 "555603f8a4de3dc6891d39cec2419e4c299bda52420b449fcc60cbf1e2b110d1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/adeotek/moca/releases/download/v0.8.5/moca-v0.8.5-linux-arm64.tar.gz"
-      sha256 "9424ec3fc7eaad9b5a670191c1e9ecec9355b3dfa001ea8d5e1e367f0ffb3e35"
+      url "https://github.com/adeotek/moca/releases/download/v0.9.0/moca-v0.9.0-linux-arm64.tar.gz"
+      sha256 "97bb7cb76e2fe5775bada8f1baf03f7a33eb462c88cacd71469ec31a326f601a"
     end
 
     on_intel do
-      url "https://github.com/adeotek/moca/releases/download/v0.8.5/moca-v0.8.5-linux-amd64.tar.gz"
-      sha256 "9e0c5b6e5c29d2ca8308170f2de2bf9230152e8dafb1a457db0efea4082a0b19"
+      url "https://github.com/adeotek/moca/releases/download/v0.9.0/moca-v0.9.0-linux-amd64.tar.gz"
+      sha256 "2ddfe8a79a985828fa3edbc526a3bbb75253bb8756eeb991ad2032088bb3db69"
     end
   end
 
